@@ -1,6 +1,6 @@
 # EX 5A 0/1 Knapsack Problem – Branch & Bound
 
-## DATE: 3-11-2025
+## DATE: 
 
 ## AIM:
 
@@ -34,8 +34,8 @@ To write a Java program to solve the **0/1 Knapsack problem using the Branch & B
 ```java
 /*
 Program to implement Knapsack Problem
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: HEMA DHARSHINI N
+Register Number: 212223220034
 */
 
 import java.util.*;
